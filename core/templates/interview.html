@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Mock Interview</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+
+        <div class="logo">
+            PlacementAI
+        </div>
+
+        <div class="nav-links">
+            <a href="/dashboard/">Dashboard</a>
+            <a href="/">Home</a>
+        </div>
+
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <h1>AI Mock Interview</h1>
+
+        <p style="text-align:center; margin-top:10px; color:#dbeafe;">
+
+            Practice placement interviews with AI-powered feedback and evaluation.
+
+        </p>
+
+        <!-- Interview Question -->
+        <div class="card" style="margin-top:35px;">
+
+            <h3>
+                Interview Question
+            </h3>
+
+            <p style="margin-top:10px;">
+                {{ question }}
+            </p>
+
+        </div>
+
+        <!-- Form -->
+        <form method="POST">
+
+            {% csrf_token %}
+
+            <textarea
+                name="answer"
+                rows="10"
+                placeholder="Write your answer here..."
+                required>
+            </textarea>
+
+            <button type="submit">
+                Submit Answer
+            </button>
+
+        </form>
+
+        <!-- AI Feedback -->
+        {% if ai_response %}
+
+        <div class="response-box">
+
+            <h2 style="margin-bottom:15px;">
+                AI Feedback
+            </h2>
+
+            <p>
+                {{ ai_response }}
+            </p>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</body>
+
+</html>

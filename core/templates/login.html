@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | PlacementAI</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+
+        <div class="logo">
+            PlacementAI
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/register/">Register</a>
+        </div>
+
+    </div>
+
+    <!-- Login Container -->
+    <div class="container" style="max-width:500px;">
+
+        <h1>Welcome Back</h1>
+
+        <p style="text-align:center; margin-top:10px; color:#dbeafe;">
+
+            Login to continue your placement preparation journey.
+
+        </p>
+
+        <!-- Login Form -->
+        <form method="POST" style="margin-top:35px;">
+
+            {% csrf_token %}
+
+            <div style="margin-bottom:20px;">
+
+                <label>Username</label>
+
+                <input
+                    type="text"
+                    name="username"
+                    placeholder="Enter your username"
+                    required>
+
+            </div>
+
+            <div style="margin-bottom:20px;">
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    required>
+
+            </div>
+
+            <button type="submit" style="width:100%;">
+                Login
+            </button>
+
+        </form>
+
+        <!-- Register Link -->
+        <p style="margin-top:25px; text-align:center;">
+
+            Don't have an account?
+
+            <a href="/register/" style="margin-left:5px;">
+                Register
+            </a>
+
+        </p>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | PlacementAI</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+
+        <div class="logo">
+            PlacementAI
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/login/">Login</a>
+        </div>
+
+    </div>
+
+    <!-- Register Container -->
+    <div class="container" style="max-width:550px;">
+
+        <h1>Create Account</h1>
+
+        <p style="text-align:center; margin-top:10px; color:#dbeafe;">
+
+            Start your AI-powered placement preparation journey today.
+
+        </p>
+
+        <!-- Register Form -->
+        <form method="POST" style="margin-top:35px;">
+
+            {% csrf_token %}
+
+            <!-- Username -->
+            <div style="margin-bottom:20px;">
+
+                <label>Username</label>
+
+                <input
+                    type="text"
+                    name="username"
+                    placeholder="Enter username"
+                    required>
+
+            </div>
+
+            <!-- Email -->
+            <div style="margin-bottom:20px;">
+
+                <label>Email</label>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Enter email"
+                    required>
+
+            </div>
+
+            <!-- Password -->
+            <div style="margin-bottom:20px;">
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    name="password1"
+                    placeholder="Create password"
+                    required>
+
+            </div>
+
+            <!-- Confirm Password -->
+            <div style="margin-bottom:20px;">
+
+                <label>Confirm Password</label>
+
+                <input
+                    type="password"
+                    name="password2"
+                    placeholder="Confirm password"
+                    required>
+
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" style="width:100%;">
+
+                Register
+
+            </button>
+
+        </form>
+
+        <!-- Login Link -->
+        <p style="margin-top:25px; text-align:center;">
+
+            Already have an account?
+
+            <a href="/login/" style="margin-left:5px;">
+
+                Login
+
+            </a>
+
+        </p>
+
+    </div>
+
+</body>
+
+</html>
